@@ -1,4 +1,4 @@
-# Network Diffusion Simulation
+# Complex Network Analysis - Linear Threshold Model (LT)
 
 A Python experiment framework for studying Linear Threshold (LT) diffusion on networks when additional nodes and bot-like nodes are added to a graph.
 
